@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.clone-use/
+.private/
+*.log
+.DS_Store
+.env
+.env.*
+next-env.d.ts
+.tsbuildinfo
