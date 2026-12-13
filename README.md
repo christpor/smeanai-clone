@@ -4,6 +4,8 @@ An educational, non-commercial rebuild of the public marketing site at
 [smean.ai](https://www.smean.ai/). It studies layout, typography, and motion in
 Next.js. It is **not affiliated with Smean AI**. See [NOTICE.md](./NOTICE.md).
 
+**Live demo:** https://smeanai-clone-por.vercel.app
+
 The goal was fidelity on two axes: the actual route inventory (including the
 Khmer `/km` mirror) and the scroll/motion feel (Lenis smooth scroll, viewport
 reveals, marquee rails, a scroll-synced product showcase). Auth and app screens

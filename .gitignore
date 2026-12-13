@@ -9,3 +9,6 @@ out/
 .env.*
 next-env.d.ts
 .tsbuildinfo
+.vercel/
+.vercel
+.env*
